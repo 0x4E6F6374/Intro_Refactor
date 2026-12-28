@@ -14,6 +14,9 @@ const { data: skills } = await useAsyncData('skills', () =>
 const { data: extras } = await useAsyncData('extras', () =>
   queryCollection('extras').first()
 )
+const { data: friends } = await useAsyncData('friends', () =>
+  queryCollection('friends').first()
+)
 
 useSeoMeta({
   title: () => `${profile.value?.name ?? ''} — ${profile.value?.headline ?? ''}`,
@@ -51,6 +54,8 @@ const monogram = computed(() => profile.value?.name?.charAt(0) ?? 'W')
     </div>
 
     <AboutSection v-if="skills && extras" :skills="skills.groups" :extras="extras.items" />
+
+    <FriendsSection v-if="friends?.items.length" :friends="friends.items" />
 
     <SiteFooter
       v-if="profile"

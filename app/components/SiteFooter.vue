@@ -21,7 +21,7 @@ const year = new Date().getFullYear()
         <div>
           <div class="mb-6 flex items-center gap-3">
             <span class="h-px w-10 bg-[var(--accent)]" />
-            <span class="label">GET IN TOUCH — 04</span>
+            <span class="label">GET IN TOUCH — 05</span>
           </div>
 
           <h2

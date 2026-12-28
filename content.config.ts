@@ -67,6 +67,18 @@ export default defineContentConfig({
           value: z.string()
         }))
       })
+    }),
+    friends: defineCollection({
+      type: 'data',
+      source: 'friends.md',
+      schema: z.object({
+        items: z.array(z.object({
+          name: z.string(),
+          url: z.string(),
+          description: z.string(),
+          avatar: z.string()
+        }))
+      })
     })
   }
 })

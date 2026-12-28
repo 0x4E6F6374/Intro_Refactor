@@ -10,7 +10,8 @@ const links = [
   { label: '项目', href: '#projects', index: '01' },
   { label: '历程', href: '#timeline', index: '02' },
   { label: '关于', href: '#about', index: '03' },
-  { label: '联系', href: '#contact', index: '04' }
+  { label: '友链', href: '#friends', index: '04' },
+  { label: '联系', href: '#contact', index: '05' }
 ]
 
 const scrolled = ref(false)
@@ -19,7 +20,7 @@ const active = ref('')
 const onScroll = () => {
   scrolled.value = window.scrollY > 24
 
-  const ids = ['projects', 'timeline', 'about', 'contact']
+  const ids = ['projects', 'timeline', 'about', 'friends', 'contact']
   let current = ''
   for (const id of ids) {
     const el = document.getElementById(id)
